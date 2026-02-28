@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Liste des produits{% endblock %}
+{% block content %}
+    <ul>
+        {% for produit in produits %}
+            <li>{{produit}}</li>
+        {% endfor %}
+        
+    </ul>
+{% endblock %}
